@@ -1,8 +1,8 @@
 # イベント・予定管理アプリ（events）
 
-イベント・予定を登録し、日時とステータス（予定／進行中／完了）で管理する Web アプリです。Next.js・Prisma・MySQL で作り、AWS（CloudFront → EC2 → RDS）に公開しています。
+イベント・予定を登録し、日時とステータス（予定／進行中／完了）で管理する Web アプリです。Next.js・Prisma・MySQL で作り、AWS（CloudFront → EC2 → RDS）に公開しました。
 
-**公開 URL：https://dpjvt51mn3i90.cloudfront.net**（費用を抑えるため普段は止めています。見せるときに `bash deploy/start.sh` で起動します。[docs/公開環境.md](docs/公開環境.md)）
+> **公開環境について**：費用をかけないよう、今は AWS の環境を消してあります。動いている様子は下のスクリーンショットをご覧ください。[docs/公開環境.md の「初めて環境を作る」](docs/公開環境.md#初めて環境を作る)の手順で作り直せます（URL は作り直すと変わります）。
 
 要件は [docs/要件定義書.md](docs/要件定義書.md) を、開発ルールは [CONTRIBUTING.md](CONTRIBUTING.md) を参照してください。
 
